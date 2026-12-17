@@ -5,6 +5,6 @@ public class TestClass {
 	
 
 		public void a() {
-			System.out.println("First Change");
+			System.out.println("new Change");
 		}
 	}
