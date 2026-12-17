@@ -5,6 +5,6 @@ public class TestClass {
 	
 
 		public void a() {
-			System.out.println("new Change");
+			System.out.println("delete change and add new one");
 		}
 	}
